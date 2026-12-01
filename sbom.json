@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-29T23:58:55Z",
+  "generated": "2026-12-01T10:59:05Z",
   "image": "cnpg-postgres",
   "tags": {
     "17": {
       "app_version": "17.12",
       "arch": "amd64",
-      "generated": "2026-11-29T23:58:16Z",
+      "generated": "2026-12-01T10:58:25Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -465,7 +465,7 @@
     "18": {
       "app_version": "18.7",
       "arch": "amd64",
-      "generated": "2026-11-29T23:56:01Z",
+      "generated": "2026-12-01T10:56:05Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -840,7 +840,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
