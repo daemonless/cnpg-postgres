@@ -19,13 +19,8 @@ PostgreSQL on FreeBSD, compatible with the CloudNativePG Kubernetes operator. In
 | **Source** | [https://www.postgresql.org/](https://www.postgresql.org/) |
 | **Website** | [https://cloudnative-pg.io/](https://cloudnative-pg.io/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `17` / `17-standard` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
-| `18` / `18-standard` / `latest` / `standard` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -112,6 +107,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **PostgreSQL (CloudNativePG)** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install cnpg-postgres
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -143,6 +146,12 @@ Save as `bastille-compose.yml`, then run `bastille up`.
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `5432` | TCP | PostgreSQL port |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `17` / `17-standard` | **FreeBSD Quarterly**. Uses stable, tested packages. | Production stability. |
+| `18` / `18-standard` / `latest` / `standard` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
